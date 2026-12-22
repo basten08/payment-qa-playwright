@@ -1,0 +1,30 @@
+{
+  "name": "payment-qa-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright + TypeScript test automation for a fictional instant-payment app",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "app": "node app/server.mjs",
+    "test": "playwright test",
+    "test:api": "playwright test --project=api",
+    "test:ui": "playwright test --project=chromium",
+    "test:smoke": "playwright test --grep @smoke --project=api --project=chromium",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:debug": "playwright test --ui",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "defects": "node scripts/defect-check.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.63.0",
+    "@types/node": "^22.20.8",
+    "playwright-core": "1.63.0",
+    "typescript": "5.9",
+    "zod": "^4.6.7"
+  }
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DemoPay</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body data-defect="{{DEFECT}}">
+  <header><strong>DemoPay</strong><span>Fictional app for test automation</span>
+    <button id="logout" class="plain" hidden>Sign out</button></header>
+  <main>
+    <section id="login-view" class="card narrow" hidden>
+      <h1>Sign in</h1>
+      <form id="login-form" novalidate>
+        <label>Username <input name="username" autocomplete="username"></label>
+        <label>Password <input name="password" type="password" autocomplete="current-password"></label>
+        <p id="login-error" class="error" role="alert"></p>
+        <button>Sign in</button>
+      </form>
+    </section>
+
+    <div id="home-view" hidden>
+      <section class="balance" aria-label="Account">
+        <h1 id="greeting"></h1>
+        <p>Available balance</p>
+        <p id="balance" data-testid="balance"></p>
+      </section>
+      <div class="columns">
+        <section class="card" aria-label="New transfer">
+          <h2>New transfer</h2>
+          <form id="transfer-form" novalidate>
+            <label>Bank <select name="bankCode"><option value="">Choose a bank</option></select></label>
+            <label>Account number <input name="accountNumber" inputmode="numeric"></label>
+            <label>Amount (Rp) <input name="amount" inputmode="numeric"></label>
+            <label>Note (optional) <input name="note" maxlength="50"></label>
+            <p id="form-error" class="error" role="alert"></p>
+            <button>Review transfer</button>
+          </form>
+          <div id="review" role="group" aria-label="Review transfer" hidden>
+            <dl>
+              <dt>To</dt><dd id="review-name"></dd>
+              <dt>Amount</dt><dd id="review-amount"></dd>
+              <dt>Fee</dt><dd id="review-fee"></dd>
+              <dt>Total</dt><dd id="review-total"></dd>
+            </dl>
+            <p id="review-error" class="error" role="alert"></p>
+            <button id="confirm">Confirm transfer</button>
+            <button id="edit" class="plain">Edit</button>
+          </div>
+          <div id="receipt" role="status" aria-label="Transfer receipt" hidden>
+            <p id="receipt-status"></p>
+            <p id="receipt-detail"></p>
+            <button id="again">New transfer</button>
+          </div>
+        </section>
+        <section class="card">
+          <h2 id="history-title">History</h2>
+          <p id="history-empty">No transfers yet.</p>
+          <ul id="history" aria-labelledby="history-title"></ul>
+        </section>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
