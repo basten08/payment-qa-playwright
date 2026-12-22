@@ -77,6 +77,6 @@ The risks, techniques and known gaps are in the [test strategy](docs/test-strate
 
 **Basten**, QA Engineer in Indonesia (UTC+7). I test payment systems: real-time transfer APIs, e-channel platforms and ATM transactions. ISTQB CTFL certified.
 
-[LinkedIn](www.linkedin.com/in/basten-96b481b5) · [Email](mailto:basten.ang@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/basten-96b481b5) · [Email](mailto:basten.ang@gmail.com)
 
 DemoPay is not based on any employer's or client's system. Its banks, customers and rules are invented.
